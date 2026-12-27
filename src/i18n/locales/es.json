@@ -68,6 +68,7 @@
     "languageHref": "pt",
     "skip": "Ir al contenido",
     "present": "Actualidad",
+    "since": "Desde {term}",
     "viewCode": "Ver código",
     "verify": "Verificar",
     "featured": "Destacado",
@@ -292,10 +293,18 @@
       }
     ]
   },
+  "spokenLanguages": {
+    "title": "Idiomas",
+    "items": [
+      "Español nativo",
+      "Portugués intermedio (buena comprensión)",
+      "Inglés intermedio (técnico avanzado)"
+    ]
+  },
   "academic": {
-    "headline": "Postulante a la maestría del PPGC/UFRGS · PLN, RAG y evaluación de LLMs",
-    "summary": "Alumno especial del PPGC/UFRGS e ingeniero de software con más de 8 años de experiencia. Quiero investigar cómo mejorar y evaluar sistemas que combinan recuperación de información y LLMs.",
-    "statement": "Ingeniero de Software con más de 8 años de experiencia; desde 2025 diseño y mejoro una plataforma RAG en producción para el Banco Central de Reserva del Perú. En la maestría del PPGC – UFRGS, donde hoy curso como alumno especial, quiero investigar cómo mejorar y evaluar sistemas que combinan recuperación de información y LLMs: segmentación de documentos, recuperación y verificación de respuestas. Mi primera experiencia de investigación fue colaborar en un benchmark de modelos de visión y lenguaje aceptado en el LXCV (CVPR 2026).",
+    "headline": "Maestría en Computación en el PPGC/UFRGS (desde 2027/1) · PLN, RAG y evaluación de LLMs",
+    "summary": "Ingeniero de software con más de 8 años de experiencia. En el PPGC/UFRGS, alumno especial en 2026 y maestría desde 2027/1. Quiero investigar cómo mejorar y evaluar sistemas que combinan recuperación de información y LLMs.",
+    "statement": "Ingeniero de Software con más de 8 años de experiencia; desde 2025 diseño y mejoro una plataforma RAG en producción para el Banco Central de Reserva del Perú. En la maestría del PPGC – UFRGS (desde 2027/1; alumno especial en 2026), quiero investigar cómo mejorar y evaluar sistemas que combinan recuperación de información y LLMs: segmentación de documentos, recuperación y verificación de respuestas. Mi primera experiencia de investigación fue colaborar en un benchmark de modelos de visión y lenguaje aceptado en el LXCV (CVPR 2026).",
     "interestsTitle": "Intereses de investigación",
     "interests": [
       "Procesamiento de Lenguaje Natural",
@@ -307,8 +316,6 @@
       "Visión computacional y modelos multimodales",
       "IA aplicada"
     ],
-    "languagesTitle": "Idiomas",
-    "languages": "Español: nativo · Portugués: intermedio (buena comprensión) · Inglés: intermedio (técnico avanzado)",
     "highlights": [
       {
         "value": "CVPR 2026",
@@ -328,7 +335,7 @@
       }
     ],
     "contribution": "Mi aporte: comparación de modelos y parte de los experimentos de adaptación few-shot con CLIP sobre CrisisMMD y DamageDataset.",
-    "contactText": "Busco orientación para la maestría del PPGC/UFRGS (ingreso 2027/1) en las líneas de Procesamiento de Lenguaje Natural, Visión Computacional y Aprendizaje de Máquina. La forma más rápida de contactarme es por correo.",
+    "contactText": "Estoy abierto a colaboraciones de investigación en Procesamiento de Lenguaje Natural, Visión Computacional y Aprendizaje de Máquina. La forma más rápida de contactarme es por correo.",
     "links": {
       "lattes": "Currículo Lattes",
       "orcid": "ORCID"

@@ -74,11 +74,11 @@ export function Section({
   );
 }
 
-function Chips({ items }: { items: string[] }) {
+function Chips({ items, label }: { items: string[]; label?: string }) {
   const t = useTranslations("site");
   if (!items.length) return null;
   return (
-    <ul className="mt-3 flex flex-wrap gap-2" aria-label={t("technologies")}>
+    <ul className="mt-3 flex flex-wrap gap-2" aria-label={label ?? t("technologies")}>
       {items.map((item) => (
         <li
           key={item}
@@ -113,6 +113,12 @@ function formatRange(
   present: string
 ) {
   return `${formatMonth(start, locale)} — ${current || !end ? present : formatMonth(end, locale)}`;
+}
+
+/** Academic term in the Brazilian style used across the site, e.g. "2027/1". */
+function formatTerm(value: string) {
+  const date = new Date(value);
+  return `${date.getUTCFullYear()}/${date.getUTCMonth() < 6 ? 1 : 2}`;
 }
 
 /** Card with a hover highlight that spans the full row, in the style of the reference design. */
@@ -222,11 +228,15 @@ export function ExperienceList({
   );
 }
 
+export type SpokenLanguages = { title: string; items: string[] };
+
 /** Research interests as chips and spoken languages, shown in the academic About section. */
 export function AcademicFocus({
   text,
+  languages,
 }: {
-  text: { interestsTitle: string; interests: string[]; languagesTitle: string; languages: string };
+  text: { interestsTitle: string; interests: string[] };
+  languages: SpokenLanguages;
 }) {
   return (
     <div className="mt-8 space-y-6">
@@ -244,8 +254,8 @@ export function AcademicFocus({
         </ul>
       </div>
       <div>
-        <h3 className="text-sm font-semibold text-haze-100">{text.languagesTitle}</h3>
-        <p className="mt-2 text-sm leading-normal text-haze-400">{text.languages}</p>
+        <h3 className="text-sm font-semibold text-haze-100">{languages.title}</h3>
+        <p className="mt-2 text-sm leading-normal text-haze-400">{languages.items.join(" · ")}</p>
       </div>
     </div>
   );
@@ -337,7 +347,16 @@ export function ProjectList({
 
 const CATEGORY_ORDER = ["ai", "backend", "frontend", "data", "devops", "tools", "design", "soft"];
 
-export function Skills({ items, labels }: { items: Skill[]; labels: Record<string, string> }) {
+export function Skills({
+  items,
+  labels,
+  languages,
+}: {
+  items: Skill[];
+  labels: Record<string, string>;
+  /** Spoken languages, shown as the last group. */
+  languages?: SpokenLanguages;
+}) {
   const groups = CATEGORY_ORDER.map((category) => ({
     category,
     skills: items.filter((s) => s.category === category),
@@ -352,25 +371,28 @@ export function Skills({ items, labels }: { items: Skill[]; labels: Record<strin
           <Chips items={skills.map((s) => s.name)} />
         </div>
       ))}
+      {languages && (
+        <div>
+          <h3 className="text-xs font-semibold uppercase tracking-wide text-haze-300">
+            {languages.title}
+          </h3>
+          <Chips items={languages.items} label={languages.title} />
+        </div>
+      )}
     </div>
   );
 }
 
-export function EducationList({
-  items,
-  locale,
-  present,
-}: {
-  items: Education[];
-  locale: Locale;
-  present: string;
-}) {
+export function EducationList({ items, locale }: { items: Education[]; locale: Locale }) {
+  const t = useTranslations("site");
   return (
     <ol className="space-y-8">
       {items.map((item) => (
         <li key={item.id} className="grid gap-1 sm:grid-cols-8 sm:gap-4">
           <p className="mt-1 text-xs font-semibold uppercase tracking-wide text-haze-500 sm:col-span-2">
-            {formatRange(item.startDate, item.endDate, !item.endDate, locale, present)}
+            {item.endDate
+              ? `${formatMonth(item.startDate, locale)} — ${formatMonth(item.endDate, locale)}`
+              : t("since", { term: formatTerm(item.startDate) })}
           </p>
           <div className="flex items-start gap-3 sm:col-span-6">
             <OrgLogo name={item.institution} />

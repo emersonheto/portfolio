@@ -14,6 +14,7 @@ import {
   Research,
   Section,
   Skills,
+  type SpokenLanguages,
 } from "@/components/site/sections";
 import {
   getProfile,
@@ -104,8 +105,6 @@ type AcademicText = {
   statement: string;
   interestsTitle: string;
   interests: string[];
-  languagesTitle: string;
-  languages: string;
   highlights: { value: string; label: string }[];
   contribution: string;
   contactText: string;
@@ -242,6 +241,7 @@ export async function PortfolioPage({
       summary: string;
       code: string;
     };
+    const spokenLanguages = root.raw("spokenLanguages") as SpokenLanguages;
     const skillLabels = root.raw("skillCategories") as Record<string, string>;
     const aiWork = root.raw("aiWork") as {
       intro: string;
@@ -292,7 +292,7 @@ export async function PortfolioPage({
       about: () => (
         <Section showTitle={isAcademic} key="about" id="about" title={nav("about")}>
           <About profile={profile} highlights={highlights} text={academic?.statement}>
-            {academic && <AcademicFocus text={academic} />}
+            {academic && <AcademicFocus text={academic} languages={spokenLanguages} />}
           </About>
         </Section>
       ),
@@ -344,12 +344,17 @@ export async function PortfolioPage({
       ),
       skills: () => (
         <Section showTitle={isAcademic} key="skills" id="skills" title={nav("skills")}>
-          <Skills items={shownSkills} labels={skillLabels} />
+          {/* The academic page already lists languages in its About section. */}
+          <Skills
+            items={shownSkills}
+            labels={skillLabels}
+            languages={isAcademic ? undefined : spokenLanguages}
+          />
         </Section>
       ),
       education: () => (
         <Section showTitle={isAcademic} key="education" id="education" title={nav("education")}>
-          <EducationList items={shownEducation} locale={locale} present={t("present")} />
+          <EducationList items={shownEducation} locale={locale} />
         </Section>
       ),
       certifications: () => (

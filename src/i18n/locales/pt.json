@@ -68,6 +68,7 @@
     "languageHref": "en",
     "skip": "Ir para o conteúdo",
     "present": "Atualidade",
+    "since": "Desde {term}",
     "viewCode": "Ver código",
     "verify": "Verificar",
     "featured": "Destaque",
@@ -292,10 +293,18 @@
       }
     ]
   },
+  "spokenLanguages": {
+    "title": "Idiomas",
+    "items": [
+      "Espanhol nativo",
+      "Português intermediário (boa compreensão)",
+      "Inglês intermediário (técnico avançado)"
+    ]
+  },
   "academic": {
-    "headline": "Candidato ao mestrado no PPGC/UFRGS · PLN, RAG e avaliação de LLMs",
-    "summary": "Aluno especial do PPGC/UFRGS e engenheiro de software com mais de 8 anos de experiência. Quero pesquisar como melhorar e avaliar sistemas que combinam recuperação de informação e LLMs.",
-    "statement": "Engenheiro de Software com mais de 8 anos de experiência; desde 2025 projeto e aprimoro uma plataforma RAG em produção para o Banco Central de Reserva do Peru. No mestrado do PPGC – UFRGS, onde hoje curso como aluno especial, quero pesquisar como melhorar e avaliar sistemas que combinam recuperação de informação e LLMs: segmentação de documentos, recuperação e verificação de respostas. Minha primeira experiência de pesquisa foi colaborar em um benchmark de modelos de visão e linguagem aceito no workshop LXCV do CVPR 2026.",
+    "headline": "Mestrado em Computação no PPGC/UFRGS (desde 2027/1) · PLN, RAG e avaliação de LLMs",
+    "summary": "Engenheiro de software com mais de 8 anos de experiência. No PPGC/UFRGS, aluno especial em 2026 e mestrado desde 2027/1. Quero pesquisar como melhorar e avaliar sistemas que combinam recuperação de informação e LLMs.",
+    "statement": "Engenheiro de Software com mais de 8 anos de experiência; desde 2025 projeto e aprimoro uma plataforma RAG em produção para o Banco Central de Reserva do Peru. No mestrado do PPGC – UFRGS (desde 2027/1; aluno especial em 2026), quero pesquisar como melhorar e avaliar sistemas que combinam recuperação de informação e LLMs: segmentação de documentos, recuperação e verificação de respostas. Minha primeira experiência de pesquisa foi colaborar em um benchmark de modelos de visão e linguagem aceito no workshop LXCV do CVPR 2026.",
     "interestsTitle": "Interesses de pesquisa",
     "interests": [
       "Processamento de Linguagem Natural",
@@ -307,8 +316,6 @@
       "Visão computacional e modelos multimodais",
       "IA aplicada"
     ],
-    "languagesTitle": "Idiomas",
-    "languages": "Espanhol: nativo · Português: intermediário (boa compreensão) · Inglês: intermediário (técnico avançado)",
     "highlights": [
       {
         "value": "CVPR 2026",
@@ -328,7 +335,7 @@
       }
     ],
     "contribution": "Minha contribuição: comparação de modelos e parte dos experimentos de adaptação few-shot com o CLIP sobre CrisisMMD e DamageDataset.",
-    "contactText": "Busco orientação para o mestrado do PPGC/UFRGS (ingresso 2027/1) nas linhas de Processamento de Linguagem Natural, Visão Computacional e Aprendizado de Máquina. A forma mais rápida de falar comigo é por e-mail.",
+    "contactText": "Estou aberto a colaborações de pesquisa em Processamento de Linguagem Natural, Visão Computacional e Aprendizado de Máquina. A forma mais rápida de falar comigo é por e-mail.",
     "links": {
       "lattes": "Currículo Lattes",
       "orcid": "ORCID"

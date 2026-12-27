@@ -68,6 +68,7 @@
     "languageHref": "es",
     "skip": "Skip to content",
     "present": "Present",
+    "since": "Since {term}",
     "viewCode": "View code",
     "verify": "Verify",
     "featured": "Featured",
@@ -292,10 +293,18 @@
       }
     ]
   },
+  "spokenLanguages": {
+    "title": "Languages",
+    "items": [
+      "Spanish (native)",
+      "Portuguese (intermediate, good comprehension)",
+      "English (intermediate, advanced technical)"
+    ]
+  },
   "academic": {
-    "headline": "Master's applicant at PPGC/UFRGS · NLP, RAG and LLM evaluation",
-    "summary": "Special student at PPGC/UFRGS and software engineer with more than 8 years of experience. I want to research how to improve and evaluate systems that combine information retrieval and LLMs.",
-    "statement": "Software Engineer with more than 8 years of experience; since 2025 I have designed and improved a production RAG platform for the Central Reserve Bank of Peru. In the Master's program at PPGC – UFRGS, where I am currently a special student, I want to research how to improve and evaluate systems that combine information retrieval and LLMs: document segmentation, retrieval and answer verification. My first research experience was collaborating on a benchmark of vision-language models accepted at the LXCV workshop at CVPR 2026.",
+    "headline": "Master's in Computer Science at PPGC/UFRGS (since 2027/1) · NLP, RAG and LLM evaluation",
+    "summary": "Software engineer with more than 8 years of experience. At PPGC/UFRGS, special student in 2026 and Master's since 2027/1. I want to research how to improve and evaluate systems that combine information retrieval and LLMs.",
+    "statement": "Software Engineer with more than 8 years of experience; since 2025 I have designed and improved a production RAG platform for the Central Reserve Bank of Peru. In the Master's program at PPGC – UFRGS (since 2027/1; special student in 2026), I want to research how to improve and evaluate systems that combine information retrieval and LLMs: document segmentation, retrieval and answer verification. My first research experience was collaborating on a benchmark of vision-language models accepted at the LXCV workshop at CVPR 2026.",
     "interestsTitle": "Research interests",
     "interests": [
       "Natural Language Processing",
@@ -307,8 +316,6 @@
       "Computer vision and multimodal models",
       "Applied AI"
     ],
-    "languagesTitle": "Languages",
-    "languages": "Spanish: native · Portuguese: intermediate (good comprehension) · English: intermediate (advanced technical)",
     "highlights": [
       {
         "value": "CVPR 2026",
@@ -328,7 +335,7 @@
       }
     ],
     "contribution": "My contribution: model comparison and part of the few-shot CLIP adaptation experiments on CrisisMMD and DamageDataset.",
-    "contactText": "I am looking for a Master's advisor at PPGC/UFRGS (2027/1 intake) in Natural Language Processing, Computer Vision and Machine Learning. The fastest way to reach me is by email.",
+    "contactText": "I am open to research collaborations in Natural Language Processing, Computer Vision and Machine Learning. The fastest way to reach me is by email.",
     "links": {
       "lattes": "Lattes CV",
       "orcid": "ORCID"
